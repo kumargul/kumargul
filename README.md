@@ -1,39 +1,20 @@
-### 👋 Hi, I'm Gulshan
+# 👋 Hi, I'm Gulshan Kumar
 
-🚀 **Cloud/DevOps Team Lead | Infrastructure Consultant | AWS Certified | Automation Enthusiast**
+Tech Lead | DevOps & Cloud Engineering | AWS | Azure | Platform Engineering
 
-- 🔧 Experienced with AWS, Terraform, Ansible, and Azure DevOps for building, securing, and scaling infrastructure
-- 💡 Proven track record delivering robust CI/CD solutions and coaching teams in DevOps best practices
-- 🌏 Based in Sydney, NSW, Australia; open to collaborating, mentoring, and knowledge-sharing
-- ☁️ Passionate about infrastructure-as-code, cloud architecture, Python scripting, and SAST/DAST tool integration
-- 👨‍👩‍👦 Advocate for work-life balance, continuous learning
-- 📷 Photography hobbyist (Canon gear), guitar learner, and lifelong technology explorer
+I specialise in leading cloud transformation, DevSecOps, and platform engineering initiatives across enterprise environments including banking and healthcare.
 
-#### 💼 **Let's connect or collaborate on:**
-- AWS DevOps/automation projects
-- Infrastructure security and threat modeling
-- Python/CI scripting and dashboarding (Dash)
-- Team performance, leadership, and mentoring
+## 🚀 What I Do
+- Lead cloud migration and remediation programs (RBA, NSW Health, CBA)
+- Build scalable IaC platforms using Terraform & Kubernetes
+- Drive DevSecOps, automation, and reliability engineering
 
----
+## 🛠️ Tech Stack
+- Cloud: AWS, Azure
+- IaC: Terraform, Ansible
+- Containers: Kubernetes, Docker
+- CI/CD: GitHub Actions, Azure DevOps, Jenkins
+- Scripting: Python, Bash, PowerShell
 
-> _"Empowering teams to deliver secure, scalable, and high-performance cloud infrastructure—one automation at a time."_
-
-### 📫 Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/kumargul/)
-
-<!--
-**kumargul/kumargul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+- LinkedIn: https://linkedin.com/in/kumargul
